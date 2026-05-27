@@ -1,23 +1,23 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-ui-marker-cluster-layer
+      <mt-map-ui-marker-cluster-layer
         ref="layer"
         id="layer"
         :options="layerOptions"
       >
-      </hq-map-ui-marker-cluster-layer>
-    </hq-map>
+      </mt-map-ui-marker-cluster-layer>
+    </mt-map>
   </div>
 </template>
 

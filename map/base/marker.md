@@ -2,10 +2,10 @@
 sidebarDepth: 0
 ---
 
-# hq-map-marker
+# mt-map-marker
 
 :::warning
-hq-map-marker 需要提供一个 hq-map-vector-layer 父级, 如果需要直接在地图上显示可以使用 hq-map-ui-marker
+mt-map-marker 需要提供一个 mt-map-vector-layer 父级, 如果需要直接在地图上显示可以使用 mt-map-ui-marker
 :::
 
 <el-tabs v-model="activeName" tab-position="right">
@@ -80,7 +80,7 @@ hq-map-marker 需要提供一个 hq-map-vector-layer 父级, 如果需要直接�
 
 ## Props
 
-#### options 支持 hq-map-marker 除 coordinates 的全部属性
+#### options 支持 mt-map-marker 除 coordinates 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

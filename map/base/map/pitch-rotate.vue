@@ -1,38 +1,38 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @ready="mapReady"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-marker
+      <mt-map-vector-layer id="v">
+        <mt-map-marker
           :coordinates="[center[0] - 0.008, center[1] - 0.008]"
-        ></hq-map-marker>
-        <hq-map-marker
+        ></mt-map-marker>
+        <mt-map-marker
           :coordinates="[center[0] + 0.008, center[1] - 0.008]"
-        ></hq-map-marker>
-        <hq-map-marker
+        ></mt-map-marker>
+        <mt-map-marker
           :coordinates="[center[0] - 0.008, center[1] + 0.008]"
-        ></hq-map-marker>
-        <hq-map-marker
+        ></mt-map-marker>
+        <mt-map-marker
           :coordinates="[center[0] + 0.008, center[1] + 0.008]"
-        ></hq-map-marker>
-      </hq-map-vector-layer>
+        ></mt-map-marker>
+      </mt-map-vector-layer>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         position="top-right"
-      ></hq-map-toolbar>
-    </hq-map>
+      ></mt-map-toolbar>
+    </mt-map>
   </div>
 </template>
 

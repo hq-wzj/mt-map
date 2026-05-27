@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-area-tool
+# mt-map-area-tool
 
 <example file="map/base/maptool/area-tool" />
 
 ## Props
 
-#### options 支持 hq-map-area-tool 全部属性
+#### options 支持 mt-map-area-tool 全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

@@ -1,33 +1,33 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="mapClick"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-marker-cluster-layer
+      <mt-map-marker-cluster-layer
         id="layer"
         :geometries="geometries"
         :options="layerOptions"
         ref="layer"
       >
-      </hq-map-marker-cluster-layer>
+      </mt-map-marker-cluster-layer>
 
-      <hq-map-panel
+      <mt-map-panel
         position="top-left"
         :draggable="false"
         custom
       >
         <el-button @click="reload">reload</el-button>
-      </hq-map-panel>
-    </hq-map>
+      </mt-map-panel>
+    </mt-map>
   </div>
 </template>
 

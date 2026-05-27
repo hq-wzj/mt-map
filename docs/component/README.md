@@ -1,36 +1,36 @@
 # 介绍
 
-HQ Map 是一个基于 Vue 2 和 MapTalks 的地图组件库，提供了丰富的地图组件，帮助你快速构建地图应用。
+MT Map 是一个基于 Vue 2 和 MapTalks 的地图组件库，提供了丰富的地图组件，帮助你快速构建地图应用。
 
 ## 安装
 
 ```bash
-npm install hq-map
+npm install mt-map
 # 或
-yarn add hq-map
+yarn add mt-map
 # 或
-pnpm add hq-map
+pnpm add mt-map
 ```
 
 ## 全局注册
 
 ```javascript
 import Vue from 'vue'
-import HqMap from 'hq-map'
+import MtMap from 'mt-map'
 
-Vue.use(HqMap)
+Vue.use(MtMap)
 ```
 
 ## 按需引入
 
 ```javascript
-import { HqMap, HqMapTileLayer, HqMapMarker } from 'hq-map'
+import { MtMap, MtMapTileLayer, MtMapMarker } from 'mt-map'
 
 export default {
   components: {
-    HqMap,
-    HqMapTileLayer,
-    HqMapMarker
+    MtMap,
+    MtMapTileLayer,
+    MtMapMarker
   }
 }
 ```
@@ -40,17 +40,17 @@ export default {
 ```vue
 <template>
   <div class="map-container">
-    <hq-map :center="[116.4074, 39.9042]" :zoom="12">
-      <hq-map-tile-layer 
+    <mt-map :center="[116.4074, 39.9042]" :zoom="12">
+      <mt-map-tile-layer 
         :url-template="urlTemplate" 
         :subdomains="['a', 'b', 'c']"
       />
-      <hq-map-marker :coordinate="[116.4074, 39.9042]">
-        <hq-map-info-window title="北京">
+      <mt-map-marker :coordinate="[116.4074, 39.9042]">
+        <mt-map-info-window title="北京">
           中华人民共和国首都
-        </hq-map-info-window>
-      </hq-map-marker>
-    </hq-map>
+        </mt-map-info-window>
+      </mt-map-marker>
+    </mt-map>
   </div>
 </template>
 
@@ -75,17 +75,17 @@ export default {
 ## 组件列表
 
 ### 基础
-- [HqMap](./base/map.md) - 地图容器
+- [MtMap](./base/map.md) - 地图容器
 
 ### 图层
-- [HqMapTileLayer](./layers/tile-layer.md) - 瓦片图层
-- [HqMapVectorLayer](./layers/vector-layer.md) - 矢量图层
+- [MtMapTileLayer](./layers/tile-layer.md) - 瓦片图层
+- [MtMapVectorLayer](./layers/vector-layer.md) - 矢量图层
 
 ### 几何图形
-- [HqMapMarker](./geometries/marker.md) - 标记点
-- [HqMapLineString](./geometries/line-string.md) - 线
-- [HqMapPolygon](./geometries/polygon.md) - 多边形
+- [MtMapMarker](./geometries/marker.md) - 标记点
+- [MtMapLineString](./geometries/line-string.md) - 线
+- [MtMapPolygon](./geometries/polygon.md) - 多边形
 
 ### 控件
-- [HqMapZoom](./controls/zoom.md) - 缩放控件
-- [HqMapScale](./controls/scale.md) - 比例尺
+- [MtMapZoom](./controls/zoom.md) - 缩放控件
+- [MtMapScale](./controls/scale.md) - 比例尺

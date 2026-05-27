@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-ui-marker
+# mt-map-ui-marker
 
 <example file="map/base/ui/marker" />
 
 ## Props
 
-#### options 支持 hq-map-ui-marker 的全部属性
+#### options 支持 mt-map-ui-marker 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

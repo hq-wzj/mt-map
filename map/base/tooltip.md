@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-tooltip
+# mt-map-tooltip
 
 <example file="map/base/ui/tooltip" />
 
 ## Props
 
-#### options 支持 hq-map-tooltip 的全部属性
+#### options 支持 mt-map-tooltip 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

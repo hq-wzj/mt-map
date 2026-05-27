@@ -1,19 +1,19 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-marker
+      <mt-map-vector-layer id="v">
+        <mt-map-marker
           :coordinates="[-0.113049 + 0.02, 51.49856 - 0.01]"
           :symbol="{
             markerType: 'ellipse',
@@ -22,9 +22,9 @@
             markerWidth: 120,
             markerHeight: 120,
           }"
-        ></hq-map-marker>
+        ></mt-map-marker>
 
-        <hq-map-marker
+        <mt-map-marker
           :coordinates="[-0.113049 - 0.015, 51.49856 - 0.01]"
           :symbol="{
             markerType: 'triangle',
@@ -33,9 +33,9 @@
             markerWidth: 120,
             markerHeight: 120,
           }"
-        ></hq-map-marker>
+        ></mt-map-marker>
 
-        <hq-map-marker
+        <mt-map-marker
           :coordinates="[-0.113049, 51.49856]"
           :symbol="{
             markerType: 'square',
@@ -44,9 +44,9 @@
             markerWidth: 120,
             markerHeight: 120,
           }"
-        ></hq-map-marker>
+        ></mt-map-marker>
 
-        <hq-map-marker
+        <mt-map-marker
           :coordinates="[-0.113049 + 0.015, 51.49856]"
           :symbol="{
             markerType: 'diamond',
@@ -55,9 +55,9 @@
             markerWidth: 120,
             markerHeight: 120,
           }"
-        ></hq-map-marker>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-marker>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

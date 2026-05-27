@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-text-box
+      <mt-map-vector-layer id="v">
+        <mt-map-text-box
           content="This is a textbox, with very long content"
           :coordinates="[-0.113049, 51.498568]"
           :width="200"
@@ -42,9 +42,9 @@
               markerLineWidth: 1,
             },
           }"
-        ></hq-map-text-box>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-text-box>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

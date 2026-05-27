@@ -1,27 +1,27 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="handleMapClick"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-panel content="拖动一下试试"></hq-map-panel>
+      <mt-map-panel content="拖动一下试试"></mt-map-panel>
 
-      <hq-map-panel
+      <mt-map-panel
         position="top-left"
         custom
       >
         <div class="custom-element">自定义内容</div>
-      </hq-map-panel>
-    </hq-map>
+      </mt-map-panel>
+    </mt-map>
   </div>
 </template>
 

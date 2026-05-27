@@ -2,7 +2,7 @@
   <div class="map">
     <div class="map-box">
       <div class="map1">
-        <hq-map
+        <mt-map
           :zoom="zoom"
           :center="center"
           :options="mapOptions"
@@ -13,23 +13,23 @@
           @pitch="pitch"
           @rotate="rotate"
         >
-          <hq-map-tile-layer
+          <mt-map-tile-layer
             id="tile"
             base
             url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
             :subdomains="['a', 'b', 'c', 'd']"
-          ></hq-map-tile-layer>
+          ></mt-map-tile-layer>
 
-          <hq-map-zoom
+          <mt-map-zoom
             position="top-left"
             zoomLevel
             slider
-          ></hq-map-zoom>
-        </hq-map>
+          ></mt-map-zoom>
+        </mt-map>
       </div>
 
       <div class="map2">
-        <hq-map
+        <mt-map
           :zoom="zoom"
           :center="center"
           :options="{
@@ -40,13 +40,13 @@
           }"
           @ready="map2Ready"
         >
-          <hq-map-tile-layer
+          <mt-map-tile-layer
             id="tile"
             base
             url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
             :subdomains="['a', 'b', 'c', 'd']"
-          ></hq-map-tile-layer>
-        </hq-map>
+          ></mt-map-tile-layer>
+        </mt-map>
       </div>
     </div>
   </div>

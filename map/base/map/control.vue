@@ -1,27 +1,27 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-zoom
+      <mt-map-zoom
         position="top-left"
         slider
         zoomLevel
-      ></hq-map-zoom>
+      ></mt-map-zoom>
 
-      <hq-map-scale></hq-map-scale>
+      <mt-map-scale></mt-map-scale>
 
-      <hq-map-overview></hq-map-overview>
-    </hq-map>
+      <mt-map-overview></mt-map-overview>
+    </mt-map>
   </div>
 </template>
 

@@ -2,7 +2,7 @@
 sidebarDepth: 0
 ---
 
-# hq-map
+# mt-map
 
 :::warning
 所有组件的父组件,如果其他组件不在 map 容器之下,会报错
@@ -80,7 +80,7 @@ sidebarDepth: 0
 
 ## Props
 
-#### options 支持 hq-map 的全部属性
+#### options 支持 mt-map 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

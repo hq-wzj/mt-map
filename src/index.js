@@ -3,100 +3,100 @@ import * as maptalks from 'maptalks'
 import './utils/customMapOptions'
 
 // Components
-import HqMap from './components/HqMap.vue'
+import MtMap from './components/MtMap.vue'
 
-import HqMapGroupTileLayer from './components/layers/HqMapGroupTileLayer.vue'
-import HqMapTileLayer from './components/layers/HqMapTileLayer.vue'
-import HqMapVectorLayer from './components/layers/HqMapVectorLayer.vue'
-import HqMapWmsLayer from './components/layers/HqMapWmsLayer.vue'
-import HqMapImageLayer from './components/layers/HqMapImageLayer.vue'
-import HqMapParticleLayer from './components/layers/HqMapParticleLayer.vue'
+import MtMapGroupTileLayer from './components/layers/MtMapGroupTileLayer.vue'
+import MtMapTileLayer from './components/layers/MtMapTileLayer.vue'
+import MtMapVectorLayer from './components/layers/MtMapVectorLayer.vue'
+import MtMapWmsLayer from './components/layers/MtMapWmsLayer.vue'
+import MtMapImageLayer from './components/layers/MtMapImageLayer.vue'
+import MtMapParticleLayer from './components/layers/MtMapParticleLayer.vue'
 
-import HqMapMarker from './components/geometries/HqMapMarker.vue'
-import HqMapLabel from './components/geometries/HqMapLabel.vue'
-import HqMapLineString from './components/geometries/HqMapLineString.vue'
-import HqMapPolygon from './components/geometries/HqMapPolygon.vue'
-import HqMapCircle from './components/geometries/HqMapCircle.vue'
-import HqMapEllipse from './components/geometries/HqMapEllipse.vue'
-import HqMapRectangle from './components/geometries/HqMapRectangle.vue'
-import HqMapSector from './components/geometries/HqMapSector.vue'
-import HqMapTextBox from './components/geometries/HqMapTextBox.vue'
+import MtMapMarker from './components/geometries/MtMapMarker.vue'
+import MtMapLabel from './components/geometries/MtMapLabel.vue'
+import MtMapLineString from './components/geometries/MtMapLineString.vue'
+import MtMapPolygon from './components/geometries/MtMapPolygon.vue'
+import MtMapCircle from './components/geometries/MtMapCircle.vue'
+import MtMapEllipse from './components/geometries/MtMapEllipse.vue'
+import MtMapRectangle from './components/geometries/MtMapRectangle.vue'
+import MtMapSector from './components/geometries/MtMapSector.vue'
+import MtMapTextBox from './components/geometries/MtMapTextBox.vue'
 
-import HqMapMultiPoint from './components/multiGeometries/HqMapMultiPoint.vue'
-import HqMapMultiLineString from './components/multiGeometries/HqMapMultiLineString.vue'
-import HqMapMultiPolygon from './components/multiGeometries/HqMapMultiPolygon.vue'
+import MtMapMultiPoint from './components/multiGeometries/MtMapMultiPoint.vue'
+import MtMapMultiLineString from './components/multiGeometries/MtMapMultiLineString.vue'
+import MtMapMultiPolygon from './components/multiGeometries/MtMapMultiPolygon.vue'
 
-import HqMapAttribution from './components/controllers/HqMapAttribution.vue'
-import HqMapOverview from './components/controllers/HqMapOverview.vue'
-import HqMapPanel from './components/controllers/HqMapPanel.vue'
-import HqMapScale from './components/controllers/HqMapScale.vue'
-import HqMapToolbar from './components/controllers/HqMapToolbar.vue'
-import HqMapZoom from './components/controllers/HqMapZoom.vue'
-import HqMapLayerSwitcher from './components/controllers/HqMapLayerSwitcher.vue'
-import HqMapCompass from './components/controllers/HqMapCompass.vue'
-import HqMapSearch from './components/controllers/HqMapSearch.vue'
+import MtMapAttribution from './components/controllers/MtMapAttribution.vue'
+import MtMapOverview from './components/controllers/MtMapOverview.vue'
+import MtMapPanel from './components/controllers/MtMapPanel.vue'
+import MtMapScale from './components/controllers/MtMapScale.vue'
+import MtMapToolbar from './components/controllers/MtMapToolbar.vue'
+import MtMapZoom from './components/controllers/MtMapZoom.vue'
+import MtMapLayerSwitcher from './components/controllers/MtMapLayerSwitcher.vue'
+import MtMapCompass from './components/controllers/MtMapCompass.vue'
+import MtMapSearch from './components/controllers/MtMapSearch.vue'
 
-import HqMapInfoWindow from './components/ui/HqMapInfoWindow.vue'
-import HqMapTooltip from './components/ui/HqMapTooltip.vue'
-import HqMapUiMarker from './components/ui/HqMapUiMarker.vue'
-import HqMapMenu from './components/ui/HqMapMenu.vue'
+import MtMapInfoWindow from './components/ui/MtMapInfoWindow.vue'
+import MtMapTooltip from './components/ui/MtMapTooltip.vue'
+import MtMapUiMarker from './components/ui/MtMapUiMarker.vue'
+import MtMapMenu from './components/ui/MtMapMenu.vue'
 
-import HqMapDrawTool from './components/tools/HqMapDrawTool.vue'
-import HqMapDistanceTool from './components/tools/HqMapDistanceTool.vue'
-import HqMapAreaTool from './components/tools/HqMapAreaTool.vue'
+import MtMapDrawTool from './components/tools/MtMapDrawTool.vue'
+import MtMapDistanceTool from './components/tools/MtMapDistanceTool.vue'
+import MtMapAreaTool from './components/tools/MtMapAreaTool.vue'
 
 // plugin
-import HqMapMarkerClusterLayer from './components/plugin/HqMapMarkerClusterLayer.vue'
-import HqMapUiMarkerClusterLayer from './components/plugin/HqMapUiMarkerClusterLayer.vue'
-import HqMapRoutePlayer from './components/plugin/HqMapRoutePlayer.vue'
+import MtMapMarkerClusterLayer from './components/plugin/MtMapMarkerClusterLayer.vue'
+import MtMapUiMarkerClusterLayer from './components/plugin/MtMapUiMarkerClusterLayer.vue'
+import MtMapRoutePlayer from './components/plugin/MtMapRoutePlayer.vue'
 
 const components = [
-  HqMap,
+  MtMap,
 
-  HqMapGroupTileLayer,
-  HqMapTileLayer,
-  HqMapVectorLayer,
-  HqMapWmsLayer,
-  HqMapImageLayer,
-  HqMapParticleLayer,
+  MtMapGroupTileLayer,
+  MtMapTileLayer,
+  MtMapVectorLayer,
+  MtMapWmsLayer,
+  MtMapImageLayer,
+  MtMapParticleLayer,
 
-  HqMapMarker,
-  HqMapLabel,
-  HqMapPolygon,
-  HqMapLineString,
-  HqMapCircle,
-  HqMapEllipse,
-  HqMapRectangle,
-  HqMapSector,
-  HqMapTextBox,
+  MtMapMarker,
+  MtMapLabel,
+  MtMapPolygon,
+  MtMapLineString,
+  MtMapCircle,
+  MtMapEllipse,
+  MtMapRectangle,
+  MtMapSector,
+  MtMapTextBox,
 
-  HqMapMultiPoint,
-  HqMapMultiLineString,
-  HqMapMultiPolygon,
+  MtMapMultiPoint,
+  MtMapMultiLineString,
+  MtMapMultiPolygon,
 
-  HqMapAttribution,
-  HqMapOverview,
-  HqMapPanel,
-  HqMapScale,
-  HqMapToolbar,
-  HqMapZoom,
-  HqMapLayerSwitcher,
-  HqMapCompass,
-  HqMapSearch,
+  MtMapAttribution,
+  MtMapOverview,
+  MtMapPanel,
+  MtMapScale,
+  MtMapToolbar,
+  MtMapZoom,
+  MtMapLayerSwitcher,
+  MtMapCompass,
+  MtMapSearch,
 
-  HqMapDrawTool,
-  HqMapDistanceTool,
-  HqMapAreaTool,
+  MtMapDrawTool,
+  MtMapDistanceTool,
+  MtMapAreaTool,
 
-  HqMapInfoWindow,
-  HqMapTooltip,
-  HqMapUiMarker,
-  HqMapMenu,
+  MtMapInfoWindow,
+  MtMapTooltip,
+  MtMapUiMarker,
+  MtMapMenu,
 
   // plugin
-  HqMapRoutePlayer,
-  HqMapMarkerClusterLayer,
-  HqMapUiMarkerClusterLayer,
+  MtMapRoutePlayer,
+  MtMapMarkerClusterLayer,
+  MtMapUiMarkerClusterLayer,
 ]
 
 const install = (Vue) => {
@@ -108,41 +108,41 @@ const install = (Vue) => {
 export default {
   maptalks,
   install,
-  HqMap,
-  HqMapGroupTileLayer,
-  HqMapTileLayer,
-  HqMapVectorLayer,
-  HqMapWmsLayer,
-  HqMapImageLayer,
-  HqMapParticleLayer,
-  HqMapMarker,
-  HqMapLabel,
-  HqMapPolygon,
-  HqMapLineString,
-  HqMapCircle,
-  HqMapEllipse,
-  HqMapRectangle,
-  HqMapSector,
-  HqMapMultiPoint,
-  HqMapMultiLineString,
-  HqMapMultiPolygon,
-  HqMapAttribution,
-  HqMapOverview,
-  HqMapPanel,
-  HqMapScale,
-  HqMapToolbar,
-  HqMapZoom,
-  HqMapLayerSwitcher,
-  HqMapCompass,
-  HqMapSearch,
-  HqMapDrawTool,
-  HqMapDistanceTool,
-  HqMapAreaTool,
-  HqMapInfoWindow,
-  HqMapTooltip,
-  HqMapUiMarker,
-  HqMapMenu,
-  HqMapMarkerClusterLayer,
-  HqMapUiMarkerClusterLayer,
-  HqMapRoutePlayer,
+  MtMap,
+  MtMapGroupTileLayer,
+  MtMapTileLayer,
+  MtMapVectorLayer,
+  MtMapWmsLayer,
+  MtMapImageLayer,
+  MtMapParticleLayer,
+  MtMapMarker,
+  MtMapLabel,
+  MtMapPolygon,
+  MtMapLineString,
+  MtMapCircle,
+  MtMapEllipse,
+  MtMapRectangle,
+  MtMapSector,
+  MtMapMultiPoint,
+  MtMapMultiLineString,
+  MtMapMultiPolygon,
+  MtMapAttribution,
+  MtMapOverview,
+  MtMapPanel,
+  MtMapScale,
+  MtMapToolbar,
+  MtMapZoom,
+  MtMapLayerSwitcher,
+  MtMapCompass,
+  MtMapSearch,
+  MtMapDrawTool,
+  MtMapDistanceTool,
+  MtMapAreaTool,
+  MtMapInfoWindow,
+  MtMapTooltip,
+  MtMapUiMarker,
+  MtMapMenu,
+  MtMapMarkerClusterLayer,
+  MtMapUiMarkerClusterLayer,
+  MtMapRoutePlayer,
 }

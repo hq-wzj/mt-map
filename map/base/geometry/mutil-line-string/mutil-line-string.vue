@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-multi-line-string
+      <mt-map-vector-layer id="v">
+        <mt-map-multi-line-string
           :coordinates="coordinates"
           :options="{
             arrowStyle: null, // arrow-style : now we only have classic
@@ -28,9 +28,9 @@
               lineWidth: 3,
             },
           }"
-        ></hq-map-multi-line-string>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-multi-line-string>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

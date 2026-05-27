@@ -1,6 +1,6 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       ref="map"
       :zoom="zoom"
       :center="center"
@@ -8,18 +8,18 @@
       @ready="mapReady"
       @click="onMapClick"
     >
-      <hq-map-group-tile-layer
+      <mt-map-group-tile-layer
         id="Base TileLayer"
         base
       >
         <template v-for="item in maps">
-          <hq-map-group-tile-layer
+          <mt-map-group-tile-layer
             v-if="item.children && item.children.length"
             :key="item.id"
             :id="item.id"
             :visible="item.visible"
           >
-            <hq-map-tile-layer
+            <mt-map-tile-layer
               v-for="citem in item.children"
               :key="citem.id"
               :id="citem.id"
@@ -30,10 +30,10 @@
               "
               :offset="(...args) => offset(item.offset, ...args)"
               :tileSystem="citem.tileSystem ? citem.tileSystem : null"
-            ></hq-map-tile-layer>
-          </hq-map-group-tile-layer>
+            ></mt-map-tile-layer>
+          </mt-map-group-tile-layer>
 
-          <hq-map-tile-layer
+          <mt-map-tile-layer
             v-else
             :key="item.id"
             :id="item.id"
@@ -45,14 +45,14 @@
             :offset="(...args) => offset(item.offset, ...args)"
             :tileSystem="item.tileSystem ? item.tileSystem : null"
             :visible="item.visible"
-          ></hq-map-tile-layer>
+          ></mt-map-tile-layer>
         </template>
-      </hq-map-group-tile-layer>
+      </mt-map-group-tile-layer>
 
-      <hq-map-layer-switcher></hq-map-layer-switcher>
+      <mt-map-layer-switcher></mt-map-layer-switcher>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-marker
+      <mt-map-vector-layer id="v">
+        <mt-map-marker
           :coordinates="markerPosition"
           :options="{
             visible: true,
@@ -75,16 +75,16 @@
               markerHeight: 34,
             },
           }"
-        ></hq-map-marker>
-      </hq-map-vector-layer>
+        ></mt-map-marker>
+      </mt-map-vector-layer>
 
-      <hq-map-panel
+      <mt-map-panel
         custom
         position="top-left"
       >
         <el-input v-model="markerPositionStr"></el-input>
-      </hq-map-panel>
-    </hq-map>
+      </mt-map-panel>
+    </mt-map>
   </div>
 </template>
 

@@ -2,7 +2,7 @@
 sidebarDepth: 0
 ---
 
-# hq-map-label
+# mt-map-label
 
 <example file="map/base/geometry/label" />
 

@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="handleMapClick"
     >
-      <hq-map-wms-layer
+      <mt-map-wms-layer
         base
         id="wms"
         urlTemplate="https://ows.terrestris.de/osm/service"
         :options="layerOptions"
-      ></hq-map-wms-layer>
-    </hq-map>
+      ></mt-map-wms-layer>
+    </mt-map>
   </div>
 </template>
 

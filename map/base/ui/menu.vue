@@ -1,27 +1,27 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="handleMapClick"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-menu :items="items"></hq-map-menu>
+      <mt-map-menu :items="items"></mt-map-menu>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-marker :coordinates="[107.3359114094676, 35.0459837016688]">
-          <hq-map-info-window title="提示">点右键试试</hq-map-info-window>
-          <hq-map-menu :items="items1"></hq-map-menu>
-        </hq-map-marker>
-      </hq-map-vector-layer>
-    </hq-map>
+      <mt-map-vector-layer id="v">
+        <mt-map-marker :coordinates="[107.3359114094676, 35.0459837016688]">
+          <mt-map-info-window title="提示">点右键试试</mt-map-info-window>
+          <mt-map-menu :items="items1"></mt-map-menu>
+        </mt-map-marker>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

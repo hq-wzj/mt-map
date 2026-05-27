@@ -1,19 +1,19 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-polygon
+      <mt-map-vector-layer id="v">
+        <mt-map-polygon
           :coordinates="[
             [-0.113049 - 0.0302, 51.49856 + 0.0081],
             [-0.113049 - 0.0369, 51.49856 + 0.0069],
@@ -28,9 +28,9 @@
             shadowOffsetX: 10,
             shadowOffsetY: 10,
           }"
-        ></hq-map-polygon>
+        ></mt-map-polygon>
 
-        <hq-map-polygon
+        <mt-map-polygon
           :coordinates="[
             [-0.113049 - 0.0302, 51.49856 + 0.0081],
             [-0.113049 - 0.0369, 51.49856 + 0.0069],
@@ -55,9 +55,9 @@
               },
             ],
           }"
-        ></hq-map-polygon>
+        ></mt-map-polygon>
 
-        <hq-map-line-string
+        <mt-map-line-string
           :coordinates="[
             [-0.113049 - 0.0302, 51.49856 + 0.0081],
             [-0.113049 - 0.0369, 51.49856 + 0.0069],
@@ -73,9 +73,9 @@
             shadowOffsetY: 10,
           }"
           @ready="(line) => line.translate(0.04, 0)"
-        ></hq-map-line-string>
+        ></mt-map-line-string>
 
-        <hq-map-line-string
+        <mt-map-line-string
           :coordinates="[
             [-0.113049 - 0.0302, 51.49856 + 0.0081],
             [-0.113049 - 0.0369, 51.49856 + 0.0069],
@@ -101,9 +101,9 @@
             ],
           }"
           @ready="(line) => line.translate(0.04, 0)"
-        ></hq-map-line-string>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-line-string>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

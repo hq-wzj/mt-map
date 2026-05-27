@@ -1,0 +1,46 @@
+#main-title
+    font-weight: bolder;
+    color: $textColor;
+    background: -webkit-linear-gradient(315deg,$accentColor 25%,$accentColorLighten);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+.vue-examples
+    // border: 0!important;
+    .card-header
+    //     border: 0!important;
+    //     .nav
+    //         .nav-link
+    //             background-color: transparent;
+    //             color: $textColor;
+    //             svg
+    //                 stroke: $textColor;
+    //         .nav-link.active
+    //             background-color: transparent;
+    //             color: $accentColor;
+    //             svg
+    //                 stroke: $accentColor;
+            .d-flex 
+                a
+                    display: flex;
+                    align-items: center;
+                svg
+                    margin-top: 3px;
+    :hover
+        .copy-code-button
+            display: block;
+
+.copy-code-button
+    display: none;
+    right: 8px!important;
+    bottom: 8px!important;
+    background: $copyColor;
+    &:hover
+        background: $copyHoverColor;
+
+{$contentClass}
+  pre, pre[class*="language-"]
+    code
+      color $codeTextColor
+  :hover .copy-code-button
+    display: block;

@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-multi-point
+# mt-map-multi-point
 
 <example file="map/base/geometry/mutil-point/mutil-point" />
 
 ## Props
 
-#### options 支持 hq-map-multi-point 除 coordinates 的全部属性
+#### options 支持 mt-map-multi-point 除 coordinates 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

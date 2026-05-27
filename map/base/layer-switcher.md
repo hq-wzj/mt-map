@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-layer-switcher
+# mt-map-layer-switcher
 
 <example file="map/base/control/layer-switcher" />
 
 ## Props
 
-#### options 支持 hq-map-layer-switcher 的全部属性
+#### options 支持 mt-map-layer-switcher 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

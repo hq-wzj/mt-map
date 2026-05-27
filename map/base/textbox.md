@@ -2,7 +2,7 @@
 sidebarDepth: 0
 ---
 
-# hq-map-textbox
+# mt-map-textbox
 
 <example file="map/base/geometry/textbox" />
 

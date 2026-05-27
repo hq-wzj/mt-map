@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-sector
+      <mt-map-vector-layer id="v">
+        <mt-map-sector
           :coordinates="[-0.113049 + 0.002, 51.498568 + 0.008]"
           :radius="900"
           :startAngle="240"
@@ -25,9 +25,9 @@
               polygonOpacity: 0.4,
             },
           }"
-        ></hq-map-sector>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-sector>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

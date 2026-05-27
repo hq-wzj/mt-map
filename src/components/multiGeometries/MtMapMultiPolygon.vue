@@ -1,0 +1,51 @@
+<template>
+  <div v-if="ready"></div>
+</template>
+
+<script>
+import { MultiPolygon } from 'maptalks'
+
+import mapMixins from '../../mixins/map'
+import optionsMixins from '../../mixins/options'
+import geometryMixins from '../../mixins/geometry'
+import { bindEvent, mergeProps, watchProps, omit } from '../../utils'
+
+export default {
+  name: 'MtMapMultiPolygon',
+
+  mixins: [mapMixins, optionsMixins, geometryMixins],
+
+  props: {
+    coordinates: {
+      type: Array,
+      required: true,
+    },
+  },
+
+  mounted() {
+    this._create()
+  },
+
+  methods: {
+    _create() {
+      if (!Array.isArray(this.coordinates) || this.coordinates.length === 0)
+        throw new Error('multi-polygon coordinates can not be empty')
+
+      this.geometry = new MultiPolygon(
+        this.coordinates,
+        omit(mergeProps(this), ['coordinates'])
+      )
+
+      bindEvent(this.geometry, this, ['ready'])
+      watchProps(this, this.geometry, [])
+
+      this.geometry.addTo(this.layer)
+
+      this.ready = true
+      this.$nextTick(() => {
+        this.$emit('ready', this.geometry, this.layer, this.map)
+      })
+    },
+  },
+}
+</script>

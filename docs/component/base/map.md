@@ -1,14 +1,14 @@
-# HqMap
+# MtMap
 
-地图容器组件，所有其他地图组件都必须放在 HqMap 组件内。
+地图容器组件，所有其他地图组件都必须放在 MtMap 组件内。
 
 ## 基础用法
 
 ```vue
 <template>
-  <hq-map :center="[116.4074, 39.9042]" :zoom="12">
-    <hq-map-tile-layer :url-template="urlTemplate" />
-  </hq-map>
+  <mt-map :center="[116.4074, 39.9042]" :zoom="12">
+    <mt-map-tile-layer :url-template="urlTemplate" />
+  </mt-map>
 </template>
 
 <script>
@@ -68,9 +68,9 @@ export default {
 <template>
   <div>
     <div>中心: {{ center }}, 缩放: {{ zoom }}</div>
-    <hq-map :center.sync="center" :zoom.sync="zoom">
-      <hq-map-tile-layer :url-template="urlTemplate" />
-    </hq-map>
+    <mt-map :center.sync="center" :zoom.sync="zoom">
+      <mt-map-tile-layer :url-template="urlTemplate" />
+    </mt-map>
   </div>
 </template>
 
@@ -91,15 +91,15 @@ export default {
 
 ```vue
 <template>
-  <hq-map 
+  <mt-map 
     :center="[116.4074, 39.9042]" 
     :zoom="12"
     :max-extent="maxExtent"
     :min-zoom="10"
     :max-zoom="18"
   >
-    <hq-map-tile-layer :url-template="urlTemplate" />
-  </hq-map>
+    <mt-map-tile-layer :url-template="urlTemplate" />
+  </mt-map>
 </template>
 
 <script>

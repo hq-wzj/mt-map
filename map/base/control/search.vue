@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}"
         :subdomains="[1, 2, 3, 4]"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-search
+      <mt-map-search
         :fetch-suggestions="querySearchAsync"
         :options="{
           position: 'top-left',
@@ -38,8 +38,8 @@
             item.name + ' ' + item.district
           }}</span>
         </template>
-      </hq-map-search>
-    </hq-map>
+      </mt-map-search>
+    </mt-map>
   </div>
 </template>
 

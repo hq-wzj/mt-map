@@ -2,7 +2,7 @@
 sidebarDepth: 0
 ---
 
-# hq-map-draw-tool
+# mt-map-draw-tool
 
 ## Demo
 
@@ -10,7 +10,7 @@ sidebarDepth: 0
 
 ## Props
 
-#### options 支持 hq-map-draw-tool 全部属性
+#### options 支持 mt-map-draw-tool 全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

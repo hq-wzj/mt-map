@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-distance-tool
+# mt-map-distance-tool
 
 <example file="map/base/maptool/distance-tool" />
 
 ## Props
 
-#### options 支持 hq-map-distance-tool 全部属性
+#### options 支持 mt-map-distance-tool 全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

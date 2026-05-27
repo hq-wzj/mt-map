@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-info-window
+# mt-map-info-window
 
 <example file="map/base/ui/info-window" />
 
 ## Props
 
-#### options 支持 hq-map-info-window 的全部属性
+#### options 支持 mt-map-info-window 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

@@ -1,18 +1,18 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
-      ref="hqMap"
+      ref="mtMap"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-route-player
+      <mt-map-route-player
         v-if="routes"
         ref="player"
         :routes="routes"
@@ -24,9 +24,9 @@
         @playcancel="onPlayCancel"
         @playpause="onPlayPause"
         @playfinish="onPlayFinish"
-      ></hq-map-route-player>
+      ></mt-map-route-player>
 
-      <hq-map-info-window
+      <mt-map-info-window
         v-if="currentCoordinate"
         title="info"
         :single="true"
@@ -36,15 +36,15 @@
       >
         <div>{{ currentItem.info }}</div>
         <div>{{ currentSpeed }}x</div>
-      </hq-map-info-window>
+      </mt-map-info-window>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="toolbarItems"
         position="top-right"
         vertical
-      ></hq-map-toolbar>
+      ></mt-map-toolbar>
 
-      <hq-map-panel
+      <mt-map-panel
         position="top-left"
         :draggable="false"
         custom
@@ -79,8 +79,8 @@
             ></el-slider>
           </div>
         </div>
-      </hq-map-panel>
-    </hq-map>
+      </mt-map-panel>
+    </mt-map>
   </div>
 </template>
 

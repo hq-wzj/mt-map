@@ -1,4 +1,4 @@
-# HQ Map
+# MT Map
 
 基于 Vue 2 和 MapTalks 的地图组件库
 
@@ -12,31 +12,31 @@
 ## 安装
 
 ```bash
-npm install hq-map
+npm install mt-map
 # 或
-yarn add hq-map
+yarn add mt-map
 # 或
-pnpm add hq-map
+pnpm add mt-map
 ```
 
 ## 快速开始
 
 ```vue
 <template>
-  <hq-map :center="[116.4074, 39.9042]" :zoom="12">
-    <hq-map-tile-layer :url-template="urlTemplate" />
-    <hq-map-marker :coordinate="[116.4074, 39.9042]" />
-  </hq-map>
+  <mt-map :center="[116.4074, 39.9042]" :zoom="12">
+    <mt-map-tile-layer :url-template="urlTemplate" />
+    <mt-map-marker :coordinate="[116.4074, 39.9042]" />
+  </mt-map>
 </template>
 
 <script>
-import { HqMap, HqMapTileLayer, HqMapMarker } from 'hq-map'
+import { MtMap, MtMapTileLayer, MtMapMarker } from 'mt-map'
 
 export default {
   components: {
-    HqMap,
-    HqMapTileLayer,
-    HqMapMarker
+    MtMap,
+    MtMapTileLayer,
+    MtMapMarker
   },
   data() {
     return {
@@ -50,51 +50,51 @@ export default {
 ## 组件列表
 
 ### 基础组件
-- `HqMap` - 地图容器
+- `MtMap` - 地图容器
 
 ### 图层组件
-- `HqMapTileLayer` - 瓦片图层
-- `HqMapVectorLayer` - 矢量图层
-- `HqMapImageLayer` - 图片图层
-- `HqMapWmsLayer` - WMS 图层
-- `HqMapGroupTileLayer` - 瓦片图层组
-- `HqMapParticleLayer` - 粒子图层
+- `MtMapTileLayer` - 瓦片图层
+- `MtMapVectorLayer` - 矢量图层
+- `MtMapImageLayer` - 图片图层
+- `MtMapWmsLayer` - WMS 图层
+- `MtMapGroupTileLayer` - 瓦片图层组
+- `MtMapParticleLayer` - 粒子图层
 
 ### 几何图形
-- `HqMapMarker` - 标记点
-- `HqMapLineString` - 线
-- `HqMapPolygon` - 多边形
-- `HqMapCircle` - 圆形
-- `HqMapRectangle` - 矩形
-- `HqMapEllipse` - 椭圆
-- `HqMapSector` - 扇形
-- `HqMapLabel` - 标签
-- `HqMapTextBox` - 文本框
+- `MtMapMarker` - 标记点
+- `MtMapLineString` - 线
+- `MtMapPolygon` - 多边形
+- `MtMapCircle` - 圆形
+- `MtMapRectangle` - 矩形
+- `MtMapEllipse` - 椭圆
+- `MtMapSector` - 扇形
+- `MtMapLabel` - 标签
+- `MtMapTextBox` - 文本框
 
 ### 控件
-- `HqMapZoom` - 缩放控件
-- `HqMapScale` - 比例尺
-- `HqMapCompass` - 指南针
-- `HqMapOverview` - 鹰眼图
-- `HqMapLayerSwitcher` - 图层切换器
-- `HqMapToolbar` - 工具栏
-- `HqMapPanel` - 面板
-- `HqMapSearch` - 搜索
+- `MtMapZoom` - 缩放控件
+- `MtMapScale` - 比例尺
+- `MtMapCompass` - 指南针
+- `MtMapOverview` - 鹰眼图
+- `MtMapLayerSwitcher` - 图层切换器
+- `MtMapToolbar` - 工具栏
+- `MtMapPanel` - 面板
+- `MtMapSearch` - 搜索
 
 ### 工具
-- `HqMapDrawTool` - 绘制工具
-- `HqMapDistanceTool` - 测距工具
-- `HqMapAreaTool` - 测面工具
+- `MtMapDrawTool` - 绘制工具
+- `MtMapDistanceTool` - 测距工具
+- `MtMapAreaTool` - 测面工具
 
 ### UI 组件
-- `HqMapInfoWindow` - 信息窗口
-- `HqMapMenu` - 右键菜单
-- `HqMapTooltip` - 提示框
+- `MtMapInfoWindow` - 信息窗口
+- `MtMapMenu` - 右键菜单
+- `MtMapTooltip` - 提示框
 
 ### 插件
-- `HqMapMarkerClusterLayer` - 点聚合图层
-- `HqMapUiMarkerClusterLayer` - UI 点聚合图层
-- `HqMapRoutePlayer` - 路线播放器
+- `MtMapMarkerClusterLayer` - 点聚合图层
+- `MtMapUiMarkerClusterLayer` - UI 点聚合图层
+- `MtMapRoutePlayer` - 路线播放器
 
 ## 开发
 

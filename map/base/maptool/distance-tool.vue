@@ -1,27 +1,27 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @ready="mapReady"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-distance-tool
+      <mt-map-distance-tool
         ref="tool"
         :enable.sync="toolEnable"
-      ></hq-map-distance-tool>
+      ></mt-map-distance-tool>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         position="top-right"
-      ></hq-map-toolbar>
-    </hq-map>
+      ></mt-map-toolbar>
+    </mt-map>
   </div>
 </template>
 

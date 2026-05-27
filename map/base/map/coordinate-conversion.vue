@@ -1,6 +1,6 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
@@ -9,18 +9,18 @@
       @moveend="update"
       @zoomend="update"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
       <div
         ref="coordinate"
         class="coordinate"
       ></div>
-    </hq-map>
+    </mt-map>
   </div>
 </template>
 

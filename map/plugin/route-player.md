@@ -2,7 +2,7 @@
 sidebarDepth: 0
 ---
 
-# hq-map-route-player
+# mt-map-route-player
 
 <example file="map/plugin/route-player/route-player" />
 

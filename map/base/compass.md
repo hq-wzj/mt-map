@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-compass
+# mt-map-compass
 
 <example file="map/base/control/compass" />
 
 ## Props
 
-#### options 支持 hq-map-compass 的全部属性
+#### options 支持 mt-map-compass 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

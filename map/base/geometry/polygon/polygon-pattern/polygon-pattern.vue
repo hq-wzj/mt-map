@@ -1,19 +1,19 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-polygon
+      <mt-map-vector-layer id="v">
+        <mt-map-polygon
           :coordinates="[
             [-0.113049 - 0.2, 51.49856 + 0.1],
             [-0.113049 + 0.2, 51.49856 + 0.1],
@@ -27,9 +27,9 @@
               polygonOpacity: 1,
             },
           }"
-        ></hq-map-polygon>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-polygon>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-wms-layer
+# mt-map-wms-layer
 
 <example file="map/base/layer/wms" />
 
 ## Props
 
-#### options 支持 hq-map-wms-layer 除 id 的全部属性
+#### options 支持 mt-map-wms-layer 除 id 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

@@ -2,13 +2,13 @@
 sidebarDepth: 0
 ---
 
-# hq-map-marker-cluster-layer
+# mt-map-marker-cluster-layer
 
 <example file="map/plugin/marker-cluster/marker-cluster" />
 
 ## Props
 
-#### options 支持 hq-map-marker-cluster-layer 除 id geometries 的全部属性
+#### options 支持 mt-map-marker-cluster-layer 除 id geometries 的全部属性
 
 :::warning
 属性优先级: defaultProps < options < 实际传入的 props

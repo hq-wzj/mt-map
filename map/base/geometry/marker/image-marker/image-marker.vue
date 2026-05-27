@@ -1,27 +1,27 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @ready="mapReady"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-vector-layer id="v">
-        <hq-map-marker
+      <mt-map-vector-layer id="v">
+        <mt-map-marker
           v-for="item in markers"
           :key="item.index"
           :coordinates="item.coordinates"
           :options="item.options"
-        ></hq-map-marker>
-      </hq-map-vector-layer>
-    </hq-map>
+        ></mt-map-marker>
+      </mt-map-vector-layer>
+    </mt-map>
   </div>
 </template>
 

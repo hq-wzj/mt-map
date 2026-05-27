@@ -1,39 +1,39 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="handleMapClick"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-toolbar :items="items"></hq-map-toolbar>
+      <mt-map-toolbar :items="items"></mt-map-toolbar>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         position="top-right"
         vertical
-      ></hq-map-toolbar>
+      ></mt-map-toolbar>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         :position="{ top: 120, left: 20 }"
         vertical
         reverseMenu
-      ></hq-map-toolbar>
+      ></mt-map-toolbar>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         position="bottom-left"
         reverseMenu
-      ></hq-map-toolbar>
-    </hq-map>
+      ></mt-map-toolbar>
+    </mt-map>
   </div>
 </template>
 

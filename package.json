@@ -1,9 +1,9 @@
 {
-  "name": "hq-map",
+  "name": "mt-map",
   "version": "1.0.0",
   "description": "基于 Vue 2 和 MapTalks 的地图组件库",
-  "main": "lib/hq-map.min.js",
-  "module": "lib/hq-map.esm.js",
+  "main": "lib/mt-map.min.js",
+  "module": "lib/mt-map.esm.js",
   "files": [
     "lib",
     "src",
@@ -30,7 +30,9 @@
     "vue": ">=2.6.0"
   },
   "dependencies": {
-    "maptalks": "^1.0.0-rc.25"
+    "core-js": "^2.6.12",
+    "maptalks": "^1.0.0-rc.25",
+    "vuepress-plugin-vue-example": "^1.1.9"
   },
   "devDependencies": {
     "@vue/babel-helper-vue-jsx-merge-props": "^1.4.0",
@@ -42,11 +44,13 @@
     "babel-plugin-syntax-jsx": "^6.18.0",
     "babel-plugin-transform-vue-jsx": "^3.7.0",
     "css-loader": "^5.2.7",
+    "element-ui": "^2.15.12",
     "eslint": "^8.34.0",
     "eslint-plugin-vue": "^9.25.0",
     "file-loader": "^3.0.1",
     "less": "^3.13.1",
     "less-loader": "^7.3.0",
+    "medium-zoom": "^1.0.6",
     "style-loader": "^2.0.0",
     "url-loader": "^4.1.1",
     "vue": "^2.7.14",

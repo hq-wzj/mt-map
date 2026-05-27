@@ -1,20 +1,20 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @click="handleMapClick"
       @ready="mapReady"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         base
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-ui-marker
+      <mt-map-ui-marker
         :coordinates="[107.3359114094676, 35.0459837016688]"
         draggable
         :single="false"
@@ -23,16 +23,16 @@
           class="chart"
           ref="chart"
         ></div>
-      </hq-map-ui-marker>
+      </mt-map-ui-marker>
 
-      <hq-map-ui-marker
+      <mt-map-ui-marker
         :coordinates="[107.3359114094676, 35.0459837016688]"
         draggable
         :single="false"
       >
         <div style="background: red">aaaaaa</div>
-      </hq-map-ui-marker>
-    </hq-map>
+      </mt-map-ui-marker>
+    </mt-map>
   </div>
 </template>
 

@@ -1,35 +1,35 @@
 <template>
   <div class="map">
-    <hq-map
+    <mt-map
       :zoom="zoom"
       :center="center"
       :options="mapOptions"
       @ready="mapReady"
     >
-      <hq-map-tile-layer
+      <mt-map-tile-layer
         id="tile"
         url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
         :subdomains="['a', 'b', 'c', 'd']"
-      ></hq-map-tile-layer>
+      ></mt-map-tile-layer>
 
-      <hq-map-draw-tool
+      <mt-map-draw-tool
         :mode="toolMode"
         :enable.sync="toolEnable"
         :once="true"
         @drawend="drawend"
-      ></hq-map-draw-tool>
+      ></mt-map-draw-tool>
 
-      <hq-map-vector-layer
+      <mt-map-vector-layer
         id="v"
         :geometries="geometries"
         @click="geometryClick"
-      ></hq-map-vector-layer>
+      ></mt-map-vector-layer>
 
-      <hq-map-toolbar
+      <mt-map-toolbar
         :items="items"
         position="top-right"
-      ></hq-map-toolbar>
-    </hq-map>
+      ></mt-map-toolbar>
+    </mt-map>
   </div>
 </template>
 
