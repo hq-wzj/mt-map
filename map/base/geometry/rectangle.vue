@@ -1,0 +1,54 @@
+<template>
+  <div class="map">
+    <hq-map
+      :zoom="zoom"
+      :center="center"
+      :options="mapOptions"
+    >
+      <hq-map-tile-layer
+        id="tile"
+        url-template="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
+        :subdomains="['a', 'b', 'c', 'd']"
+      ></hq-map-tile-layer>
+
+      <hq-map-vector-layer id="v">
+        <hq-map-rectangle
+          :coordinates="[-0.113049 + 0.002, 51.498568 + 0.008]"
+          :width="800"
+          :height="700"
+          :options="{
+            symbol: {
+              lineColor: '#34495e',
+              lineWidth: 2,
+              polygonFill: '#34495e',
+              polygonOpacity: 0.4,
+            },
+          }"
+        ></hq-map-rectangle>
+      </hq-map-vector-layer>
+    </hq-map>
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      zoom: 14,
+      center: [-0.113049, 51.498568],
+      mapOptions: {
+        minZoom: 2,
+        maxZoom: 18,
+      },
+    }
+  },
+  methods: {},
+}
+</script>
+
+<style lang="less" scoped>
+.map {
+  width: 100%;
+  height: 500px;
+}
+</style>

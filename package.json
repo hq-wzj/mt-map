@@ -1,0 +1,61 @@
+{
+  "name": "hq-map",
+  "version": "1.0.0",
+  "description": "基于 Vue 2 和 MapTalks 的地图组件库",
+  "main": "lib/hq-map.min.js",
+  "module": "lib/hq-map.esm.js",
+  "files": [
+    "lib",
+    "src",
+    "docs"
+  ],
+  "scripts": {
+    "dev": "vuepress dev docs --no-cache",
+    "build:doc": "vuepress build docs",
+    "build": "webpack --config build/webpack.prod.js",
+    "build:components": "webpack --config build/webpack.component.js",
+    "lint": "eslint \"**/*.{js,vue}\"",
+    "lint-fix": "eslint --fix \"**/*.{js,vue}\""
+  },
+  "keywords": [
+    "vue",
+    "maptalks",
+    "map",
+    "gis",
+    "component"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": ">=2.6.0"
+  },
+  "dependencies": {
+    "maptalks": "^1.0.0-rc.25"
+  },
+  "devDependencies": {
+    "@vue/babel-helper-vue-jsx-merge-props": "^1.4.0",
+    "@vue/babel-preset-jsx": "^1.4.0",
+    "@vuepress/plugin-back-to-top": "^1.9.9",
+    "@vuepress/plugin-medium-zoom": "^1.9.8",
+    "babel-eslint": "^10.1.0",
+    "babel-loader": "^8.3.0",
+    "babel-plugin-syntax-jsx": "^6.18.0",
+    "babel-plugin-transform-vue-jsx": "^3.7.0",
+    "css-loader": "^5.2.7",
+    "eslint": "^8.34.0",
+    "eslint-plugin-vue": "^9.25.0",
+    "file-loader": "^3.0.1",
+    "less": "^3.13.1",
+    "less-loader": "^7.3.0",
+    "style-loader": "^2.0.0",
+    "url-loader": "^4.1.1",
+    "vue": "^2.7.14",
+    "vue-loader": "^15.10.1",
+    "vue-style-loader": "^4.1.3",
+    "vue-template-compiler": "^2.7.14",
+    "vuepress": "^1.9.9",
+    "webpack": "^4.46.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-merge": "^5.8.0"
+  }
+}
